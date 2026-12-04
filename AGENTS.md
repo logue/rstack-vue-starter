@@ -14,7 +14,7 @@ This project uses Rstack CLI as its JS toolchain:
 - **Language**: TypeScript 7
 - **Package manager**: pnpm (do not use npm or yarn)
 
-**Last updated**: 2026-10-11
+**Last updated**: 2026-12-04
 **Verified with**: `package.json` in this repository
 
 ### Tool Versions
@@ -24,7 +24,7 @@ See `package.json` for authoritative dependency versions.
 This guide assumes:
 
 - TypeScript 7.0.2 or later
-- rstack 0.8.4 or later
+- rstack 0.9.5 or later
 
 **If you encounter version-related issues, check `package.json` directly—it is the source of truth.**
 
@@ -49,7 +49,7 @@ When you open the project in VS Code, you'll be prompted to install recommended 
 ### Project Structure
 
 This project uses the Rstack CLI as a unified interface for the library,
-demo application, tests, and linting:
+demo, tests, and linting:
 
 - **Rsbuild** - Builds the application
   - Command: `pnpm run build`
@@ -88,6 +88,15 @@ TypeScript compiler options remain separated by use case:
 Use Rsdoctor analysis internally to support evidence-based bundle optimization.
 Keep this workflow read-only unless the user explicitly asks for setup or code
 changes.
+
+The `rg` command (ripgrep) used below is a standalone tool and is not installed
+by `pnpm install`. Install it with your OS package manager if it is unavailable:
+
+- macOS (Homebrew): `brew install ripgrep`
+- Debian/Ubuntu: `sudo apt install ripgrep`
+- Windows (WinGet): `winget install BurntSushi.ripgrep.MSVC`
+
+Verify the installation with `rg --version`.
 
 - First check a user-provided or known path for a real `rsdoctor-data.json`. If
   no path is available and a report needs to be generated, run
@@ -199,3 +208,15 @@ Example:
 
 - ✓ Tests in `` `__tests__` `` directories
 - ✗ Tests in `**tests**` directories (incorrect)
+
+## Git & PR Rules
+
+- Commit messages follow [**Conventional Commits**](https://www.conventionalcommits.org/):
+  ```
+  feat(auth): add JWT refresh token rotation
+  fix(api): handle 429 rate limit with exponential backoff
+  docs: update README setup instructions
+  ```
+- PRs should be focused on a single purpose; aim for diffs under ~400 lines.
+- Minimum **1 approving review** required before merging to `master`.
+- PR description must include: what changed, how to test, and screenshots if UI is affected.

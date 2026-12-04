@@ -40,34 +40,34 @@
   "dependencies": {
     "pinia": "^4.1.0",
     "pinia-plugin-persistedstate": "^4.7.1",
-    "vue": "^3.5.45",
-    "vue-router": "^5.5.1"
+    "vue": "^3.5.47",
+    "vue-router": "^5.6.1"
   },
   "devDependencies": {
     "@rsbuild/plugin-type-check": "^1.6.1",
     "@rsbuild/plugin-vue": "^2.0.1",
     "@rsdoctor/agent-cli": "^0.1.2",
-    "@rsdoctor/core": "^2.0.3",
+    "@rsdoctor/core": "^2.0.4",
     "@testing-library/dom": "^10.4.2",
-    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/vue": "^8.1.0",
     "@tsconfig/node-lts": "^26.0.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@vue-devtools-rstack/rsbuild": "^0.1.0",
     "@vue/test-utils": "^2.6.0",
     "@vue/tsconfig": "^0.9.1",
     "happy-dom": "^21.0.4",
-    "npm-run-all2": "^9.0.4",
-    "oxfmt": "^0.78.0",
-    "oxlint": "^1.93.0",
-    "oxlint-tsgolint": "^7.0.2007",
+    "npm-run-all2": "^9.1.0",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "oxlint-tsgolint": "^7.0.2009",
     "rimraf": "^6.1.4",
-    "rstack": "^0.9.2",
+    "rstack": "^0.9.5",
     "taze": "^21.3.0",
     "typescript": "^7.0.2",
-    "vize": "^0.765.0"
+    "vize": "^0.839.0"
   },
-  "packageManager": "pnpm@12.21.0",
+  "packageManager": "pnpm@12.26.0",
   "stackblitz": {
     "startCommand": "pnpm run test:unit"
   }

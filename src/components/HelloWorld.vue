@@ -1,7 +1,5 @@
 <script lang="ts" setup vapor>
-defineProps<{
-  msg: string;
-}>();
+const { msg = '' } = defineProps<{ msg?: string }>();
 </script>
 
 <template>
