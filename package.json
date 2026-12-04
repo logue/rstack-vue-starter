@@ -1,6 +1,6 @@
 {
   "name": "rstack-vue-starter",
-  "version": "1.6.4",
+  "version": "1.6.5",
   "private": true,
   "description": "Vue3 TypeScript Starter project for Rstack.",
   "homepage": "https://github.com/logue/rstack-vue-starter",
