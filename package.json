@@ -1,6 +1,6 @@
 {
   "name": "rstack-vue-starter",
-  "version": "1.6.5",
+  "version": "1.6.6",
   "private": true,
   "description": "Vue3 TypeScript Starter project for Rstack.",
   "homepage": "https://github.com/logue/rstack-vue-starter",
@@ -41,7 +41,7 @@
     "pinia": "^4.1.0",
     "pinia-plugin-persistedstate": "^4.7.1",
     "vue": "^3.5.47",
-    "vue-router": "^5.6.1"
+    "vue-router": "^5.7.1"
   },
   "devDependencies": {
     "@rsbuild/plugin-type-check": "^1.6.1",
@@ -52,22 +52,22 @@
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/vue": "^8.1.0",
     "@tsconfig/node-lts": "^26.0.1",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@vue-devtools-rstack/rsbuild": "^0.1.0",
     "@vue/test-utils": "^2.6.0",
     "@vue/tsconfig": "^0.9.1",
     "happy-dom": "^21.0.4",
     "npm-run-all2": "^9.1.0",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2009",
     "rimraf": "^6.1.4",
-    "rstack": "^0.9.5",
+    "rstack": "^0.10.2",
     "taze": "^21.3.0",
     "typescript": "^7.0.2",
-    "vize": "^0.839.0"
+    "vize": "^0.885.0"
   },
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.29.0",
   "stackblitz": {
     "startCommand": "pnpm run test:unit"
   }
