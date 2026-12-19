@@ -1,13 +1,13 @@
 <template>
   <div class="item">
     <i>
-      <slot name="icon"></slot>
+      <slot name="icon" />
     </i>
     <div class="details">
       <h3>
-        <slot name="heading"></slot>
+        <slot name="heading" />
       </h3>
-      <slot></slot>
+      <slot />
     </div>
   </div>
 </template>
@@ -43,8 +43,8 @@ h3 {
 
 @media (min-width: 1024px) {
   .item {
-    padding: 0.4rem 0 1rem calc(var(--section-gap) / 2);
     margin-top: 0;
+    padding: 0.4rem 0 1rem calc(var(--section-gap) / 2);
   }
 
   i {
@@ -53,9 +53,9 @@ h3 {
     left: -26px;
     width: 50px;
     height: 50px;
-    background: var(--color-background);
     border: 1px solid var(--color-border);
     border-radius: 8px;
+    background: var(--color-background);
   }
 
   .item:before {
@@ -63,8 +63,8 @@ h3 {
     bottom: calc(50% + 25px);
     left: 0;
     height: calc(50% - 25px);
-    content: ' ';
     border-left: 1px solid var(--color-border);
+    content: ' ';
   }
 
   .item:after {
@@ -72,8 +72,8 @@ h3 {
     top: calc(50% + 25px);
     left: 0;
     height: calc(50% - 25px);
-    content: ' ';
     border-left: 1px solid var(--color-border);
+    content: ' ';
   }
 
   .item:first-of-type:before {

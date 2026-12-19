@@ -1,6 +1,6 @@
 {
   "name": "rstack-vue-starter",
-  "version": "1.6.6",
+  "version": "1.7.0",
   "private": true,
   "description": "Vue3 TypeScript Starter project for Rstack.",
   "homepage": "https://github.com/logue/rstack-vue-starter",
@@ -21,6 +21,7 @@
   "scripts": {
     "dev": "rs dev --open",
     "lint": "run-s lint:*",
+    "lint:annealer": "anyl --write .",
     "lint:check": "vize lint --type-aware",
     "lint:oxlint": "oxlint --fix",
     "lint:oxfmt": "oxfmt",
@@ -38,16 +39,16 @@
     "prepare": "rs hooks && pnpm run skills:install"
   },
   "dependencies": {
-    "pinia": "^4.1.0",
+    "pinia": "^4.1.1",
     "pinia-plugin-persistedstate": "^4.7.1",
-    "vue": "^3.5.47",
-    "vue-router": "^5.7.1"
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.6"
   },
   "devDependencies": {
-    "@rsbuild/plugin-type-check": "^1.6.1",
+    "@rsbuild/plugin-type-check": "^2.0.0",
     "@rsbuild/plugin-vue": "^2.0.1",
     "@rsdoctor/agent-cli": "^0.1.2",
-    "@rsdoctor/core": "^2.0.4",
+    "@rsdoctor/core": "^2.0.5",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/vue": "^8.1.0",
@@ -56,18 +57,19 @@
     "@vue-devtools-rstack/rsbuild": "^0.1.0",
     "@vue/test-utils": "^2.6.0",
     "@vue/tsconfig": "^0.9.1",
+    "annealer": "0.4.0",
     "happy-dom": "^21.0.4",
     "npm-run-all2": "^9.1.0",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
-    "oxlint-tsgolint": "^7.0.2009",
-    "rimraf": "^6.1.4",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "rimraf": "^6.1.5",
     "rstack": "^0.10.2",
     "taze": "^21.3.0",
-    "typescript": "^7.0.2",
-    "vize": "^0.885.0"
+    "typescript": "^7.1.2",
+    "vize": "^0.919.0"
   },
-  "packageManager": "pnpm@12.29.0",
+  "packageManager": "pnpm@12.30.1",
   "stackblitz": {
     "startCommand": "pnpm run test:unit"
   }

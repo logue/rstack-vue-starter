@@ -9,9 +9,7 @@ lockfile:
 # Version selection is delegated to package.json constraints.
 minimumReleaseAge: 0
 
-overrides:
-  minimatch: '>=11.0.12'
-  glob: '>=15.0.3'
+overrides: {}
 
 # Agent skills
 permissions:
@@ -19,7 +17,3 @@ permissions:
     skills: true
   taze:
     skills: true
-
-skills:
-  dirs:
-    - .agents/skills
