@@ -9,11 +9,15 @@ lockfile:
 # Version selection is delegated to package.json constraints.
 minimumReleaseAge: 0
 
-overrides: {}
+overrides:
+  minimatch: '>=11.0.23'
+  glob: '>=15.0.12'
 
 # Agent skills
 permissions:
   rstack:
     skills: true
   taze:
+    skills: true
+  vue-router:
     skills: true
