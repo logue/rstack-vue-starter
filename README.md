@@ -59,5 +59,5 @@ When you use this template, try follow the checklist to update your info properl
 
 ## License
 
-©2025-2026 by Logue.
+©2025-2027 by Logue.
 Licensed under the [MIT License](LICENSE).

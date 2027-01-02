@@ -1,6 +1,6 @@
 {
   "name": "rstack-vue-starter",
-  "version": "1.7.3",
+  "version": "1.7.4",
   "private": true,
   "description": "Vue3 TypeScript Starter project for Rstack.",
   "homepage": "https://github.com/logue/rstack-vue-starter",
@@ -42,7 +42,7 @@
   "dependencies": {
     "pinia": "^4.1.1",
     "pinia-plugin-persistedstate": "^4.7.1",
-    "vue": "^3.5.48",
+    "vue": "^3.5.49",
     "vue-router": "^5.7.7"
   },
   "devDependencies": {
@@ -58,7 +58,7 @@
     "@vue-devtools-rstack/rsbuild": "^0.1.0",
     "@vue/test-utils": "^2.6.0",
     "@vue/tsconfig": "^0.9.1",
-    "annealer": "0.5.0",
+    "annealer": "0.5.1",
     "happy-dom": "^21.0.4",
     "npm-run-all2": "^9.1.0",
     "oxfmt": "^0.85.0",
@@ -68,7 +68,7 @@
     "rstack": "^0.11.0",
     "taze": "^21.4.0",
     "typescript": "^7.1.2",
-    "vize": "^0.935.0"
+    "vize": "^0.936.0"
   },
   "packageManager": "pnpm@12.31.0",
   "stackblitz": {

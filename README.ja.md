@@ -59,5 +59,5 @@ Lint/Format は [Oxlint](https://oxc.rs/docs/guide/usage/linter.html) と [Oxfmt
 
 ## License
 
-©2025-2026 by Logue.
+©2025-2027 by Logue.
 Licensed under the [MIT License](LICENSE).
